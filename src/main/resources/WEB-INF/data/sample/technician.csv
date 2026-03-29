@@ -1,0 +1,5 @@
+key,key:userAccount,licenseNumber,phoneNumber,specialisation,annualHealthTest,yearsOfExperience,certifications
+technician-01,user-account-technician-01,AZ012345,+340123456789,Lorem ipsum dolor sit,TRUE,60,Lorem ipsum dolor sit amet. consectetur adipiscing elit. Sed do: eiusmod tempor incididunt ut labore et dolore magna aliqua! Ut*
+technician-02,user-account-technician-02,BB234567,+34012345678,Lorem ipsum dolor sit,TRUE,60,Lorem ipsum dolor sit amet. consectetur adipiscing elit. Sed do: eiusmod tempor incididunt ut labore et dolore magna aliqua! Ut*
+technician-03,user-account-technician-03,AZ456789,+3401234567,Lorem ipsum dolor sit,TRUE,60,Lorem ipsum dolor sit amet. consectetur adipiscing elit. Sed do: eiusmod tempor incididunt ut labore et dolore magna aliqua! Ut*
+

@@ -1,0 +1,26 @@
+key,enabled,identity,password,username
+user-account-consumer-01,true,"UserIdentity{name: 'Peter', surname: 'Consumer', email: 'peter@acme.com'}",consumer1,consumer1
+user-account-consumer-02,true,"UserIdentity{name: 'Mary', surname: '貸んい建濯よ芝弾テソ Λορεμ ιπσθμ', email: 'mary@acme.com'}",consumer2,consumer2
+user-account-consumer-03,true,"UserIdentity{name: 'Manolo', surname: '之乎路可良 ᏥᏲᏎᎭ', email: 'manolo@acme.com'}",consumer3,consumer3
+user-account-provider-01,true,"UserIdentity{name: 'Laurel', surname: 'Provider', email: 'laurel@acme.com'}",provider1,provider1
+user-account-provider-02,true,"UserIdentity{name: 'Martina', surname: 'коза თხა', email: 'martina@acme.com'}",provider2,provider2
+user-account-provider-03,true,"UserIdentity{name: 'Antonia', surname: 'אבטיח Æløzå', email: 'antonia@acme.com'}",provider3,provider3
+user-account-manager-01,true,"UserIdentity{name: 'Diego', surname: 'Real', email: 'diegotele@acme.com'}",manager1,manager1
+user-account-manager-02,true,"UserIdentity{name: 'Juan', surname: 'De Dios', email: 'jdd@acme.com'}",manager2,manager2
+user-account-manager-03,true,"UserIdentity{name: 'Antonio', surname: 'Lobato', email: 'lobato@acme.com'}",manager3,manager3
+user-account-customer-01,true,"UserIdentity{name: 'Javier', surname: 'Marquez', email: 'javier@acme.com'}",customer1,customer1
+user-account-customer-02,true,"UserIdentity{name: 'Marcos', surname: 'Rosa', email: 'marcos@acme.com'}",customer2,customer2
+user-account-customer-03,true,"UserIdentity{name: 'Jaime', surname: 'Zapata', email: 'jaime@acme.com'}",customer3,customer3
+user-account-assistanceAgent-01,true,"UserIdentity{name: 'Javier', surname: 'Leua', email: 'javi@acme.com'}",agent1,agent1
+user-account-assistanceAgent-02,true,"UserIdentity{name: 'Keia', surname: 'Laodsfhuai', email: 'keia@acme.com'}",agent2,agent2
+user-account-assistanceAgent-03,true,"UserIdentity{name: 'Otavio', surname: 'López', email: 'otaavio@acme.com'}",manager03,manager03
+user-account-administrator-02,true,"UserIdentity{name: 'Patricio', surname: 'Yarek', email: 'patricio@acme.com'}",administrator1,administrator1
+user-account-administrator-03,true,"UserIdentity{name: 'Kevin', surname: 'Laporta', email: 'kevin@acme.com'}",administrator2,administrator2
+user-account-member-01,true,"UserIdentity{name: 'Manuel', surname: 'Perez', email: 'manuel@acme.com'}",member1,member1
+user-account-member-02,true,"UserIdentity{name: 'Carlos', surname: 'Gomez', email: 'carlos@acme.com'}",member2,member2
+user-account-member-03,true,"UserIdentity{name: 'Sonia', surname: 'Sanchez', email: 'sonia@acme.com'}",member3,member3
+user-account-member-04,true,"UserIdentity{name: 'Rodrigo', surname: 'Moreno', email: 'rodrigo@acme.com'}",member4,member4
+user-account-member-05,true,"UserIdentity{name: 'Pablo', surname: 'Valverde', email: 'pablo@acme.com'}",member,member
+user-account-technician-01,true,"UserIdentity{name: 'Jorge', surname: 'Molina', email: 'jorge@acme.com'}",technician1,technician1
+user-account-technician-02,true,"UserIdentity{name: 'Pedro', surname: 'Benito', email: 'pedro@acme.com'}",technician2,technician2
+user-account-technician-03,true,"UserIdentity{name: 'Arturo', surname: 'Coello', email: 'arturo@acme.com'}",technician3,technician3

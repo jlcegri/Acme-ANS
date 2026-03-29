@@ -1,0 +1,42 @@
+# messages-en.i18n
+#
+# Copyright (C) 2012-2025 Rafael Corchuelo.
+#
+# In keeping with the traditional purpose of furthering education and research, it is
+# the policy of the copyright owner to permit non-commercial use and redistribution of
+# this software. It has been tested carefully, but it is not guaranteed for any particular
+# purposes.  The copyright owner does not offer any warranties or representations, nor do
+# they accept any liabilities with respect to them.
+
+assistance-agent.tracking-log.form.title = Tracking log form
+assistance-agent.tracking-log.list.title = List of Tracking logs
+
+assistanceAgent.trackingLog.form.label.lastUpdateMoment = Last update moment
+assistanceAgent.trackingLog.form.label.step = Step
+assistanceAgent.trackingLog.form.label.resolutionPercentage = Resolution percentage
+assistanceAgent.trackingLog.form.label.status = Status
+assistanceAgent.trackingLog.form.label.resolution = Resolution
+assistanceAgent.trackingLog.form.label.claim = Claim
+assistanceAgent.trackingLog.form.label.confirmation = Do you want to confirm?
+
+assistanceAgent.trackingLog.form.button.publish = Publish
+assistanceAgent.trackingLog.form.button.create = Create
+assistanceAgent.trackingLog.form.button.update = Update
+assistanceAgent.trackingLog.form.button.delete = Delete
+ 
+assistanceAgent.trackingLog.list.label.registrationMoment = Registration moment
+assistanceAgent.trackingLog.list.label.lastUpdateMoment = Last update moment
+assistanceAgent.trackingLog.list.label.step = Step
+assistanceAgent.trackingLog.list.label.resolutionPercentage = Resolution percentage
+assistanceAgent.trackingLog.list.label.status = Status
+assistanceAgent.trackingLog.list.label.resolution = Resolution
+
+assistanceAgent.trackingLog.list.button.create = Create
+
+assistanceAgent.trackingLog.form.error.incorrect-status-pending = Pending status must be under 100 percentage
+assistanceAgent.trackingLog.form.error.incorrect-status = The status must be ACCEPTED or REJECTED when the percentage is 100
+assistanceAgent.trackingLog.form.error.incorrect-number-logs = When the percentage is 100, it can't be more than one tracking log
+assistanceAgent.trackingLog.form.error.incorrect-percentage = The resolution percentage must be greater than the previous tracking log's resolution percentage
+assistanceAgent.trackingLog.form.error.incorrect-resolution-pending = Resolution must be empty when the status is PENDING
+assistanceAgent.trackingLog.form.error.incorrect-resolution = Resolution is required when the status is not PENDING
+assistanceAgent.trackingLog.form.error.claimNotPublished = Claim must be published

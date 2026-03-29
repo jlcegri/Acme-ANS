@@ -1,0 +1,36 @@
+# messages-es.i18n
+#
+# Copyright (C) 2012-2025 Rafael Corchuelo.
+#
+# In keeping with the traditional purpose of furthering education and research, it is
+# the policy of the copyright owner to permit non-commercial use and redistribution of
+# this software. It has been tested carefully, but it is not guaranteed for any particular
+# purposes.  The copyright owner does not offer any warranties or representations, nor do
+# they accept any liabilities with respect to them.
+
+assistance-agent.claim.form.title = Detalles de reclamaciones
+assistance-agent.claim.list.title = Lista de reclamaciones
+
+assistanceAgent.claim.form.label.registrationMoment = Momento de registro
+assistanceAgent.claim.form.label.passengerEmail = Email
+assistanceAgent.claim.form.label.description = Descripcion
+assistanceAgent.claim.form.label.type = Tipo
+assistanceAgent.claim.form.label.leg = Tramo de vuelo
+assistanceAgent.claim.form.label.status = Estado
+
+assistanceAgent.claim.form.button.publish = Publicar
+assistanceAgent.claim.form.button.create = Crear
+assistanceAgent.claim.form.button.update = Actualizar
+assistanceAgent.claim.form.button.delete = Borrar
+ 
+assistanceAgent.claim.list.label.registrationMoment = Momento de registro 
+assistanceAgent.claim.list.label.passengerEmail = Email
+assistanceAgent.claim.list.label.description = Descripcion
+assistanceAgent.claim.list.label.type = Tipo
+assistanceAgent.claim.list.label.status = Estado
+
+assistanceAgent.claim.list.button.create = Crear
+assistanceAgent.claim.form.show.trackingLogs = Ver Registros
+
+assistanceAgent.claim.form.error.registrationAfterArrival = El momento de registro debe ser posterior a la llegada del vuelo.
+assistanceAgent.claim.form.error.empty = El reclamo no puede modificarse si ya tiene seguimiento registrado.

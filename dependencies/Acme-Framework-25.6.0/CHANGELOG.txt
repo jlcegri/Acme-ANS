@@ -1,0 +1,376 @@
+# CHANGELOG.txt
+#
+# Copyright (C) 2012-2025 Rafael Corchuelo.
+#
+# In keeping with the traditional purpose of furthering education and research, it is
+# the policy of the copyright owner to permit non-commercial use and redistribution of
+# this software.  It has been tested carefully, but it is not guaranteed for any particular
+# purposes.  The copyright owner does not offer any warranties or representations, nor do
+# they accept any liabilities with respect to them.
+
+** Year 2025 ******************************************************************
+
+- 25.1.0 CHANGELOG files were spell-checked and reformatted to make them a bit 
+more readable. Eclipse's project explorer now hides target, Maven, JVM, and other 
+cumbersome resources. Java 21 is now fully supported.	Acme projects are now 
+configured so that they use the default JRE that is configured at the workspace
+level. The Spring Framework was updated to the latest version that supports Java  
+EE. Some third-party components were upgraded (JSoup, Apache Commons, and Open CSV).
+There's a new companion script called "package-project" that helps you package 
+your projects and their dependencies into a .zip file that is ready for delivery. 
+There's a new companion script called "check-i18n" that helps you identify some 
+issues with your i18n codes. The properties related to you project name and 
+version are now read from you POM file to prevent duplication; the "display" 
+properties have been removed altogether. The framework now hides an easter egg.
+There's a new error page that catches catastrophic errors that were previously 
+thrown to Tomcat. Logs provide a bit more info regarding non-handled throwables. 
+Minor fixes in the OLV configuration. All "webapp" resources, except for TLDs, 
+can be stored in "src/main/resources", which simplifies the structure of your 
+projects.  Now, it's more difficult to accidentally override the i18n codes in 
+the framework. Changes to the HTML formatter were performed to ensure maximum 
+compatibility across as many browsers as possible. The sign-in/up/out menu options
+ are now embedded into the framework menu. Acme tags were polished: "acme:message"
+ and "acme:print" were mixed together into a new "acme:print" tag.  Readonly input
+boxes don't show any placeholders now. Some problems with testing for different 
+locales were fixed. The launchers now report on the JRE being used. The launchers 
+have been reworked to make them far more flexible regarding configuration. The 
+testing-tester#analyse launcher now has a GUI that facilitates it all. The populator 
+now supports several population batches, which facilitates fixing incomplete test 
+suites.	The populator now ensures that the default English locale is in place, 
+independently from the current contextual locale. The populator now reports as 
+many validation failures as possible; it checks types and annotations more deeply.
+Entities can now be saved even if they are not valid; this helps dealing with 
+drafts.  The inquirer now works on the development/production/test databases.  
+GUIs are now displayed on the foreground by default. Validation constraints 
+have been greatly simplified and enhanced; the compiler can now report on many  
+improper uses of validation annotations; all validation constraints are checked  
+during population. The data model now fully supports implementing derived attributes 
+that require issuing queries to the database. In addition to GUI controllers, 
+REST controllers are now (partially) supported. The role system has been reworked 
+as a realm system with roles and squads.  There's now a clear distinction amongst 
+realm instances and realm types. Peppered efficiency improvements; applications 
+typically run roughly 1-5% faster.
+
+- 25.2.0 Improvements to the "package-project" script; it's more robust and now 
+requests the workgroup and deliverable codes to determine the name of the package.
+Minor fixes in scripts "clean-workspace" and "create-launchers". There's a new 
+feature "/any/system/set-parameter?key=...&value=..." that allows to set some 
+configuration parameters; currently, it only supports key "moment", which can be 
+set to a value with format "yyyy/MM/dd HH:mm", and "random", which can be set to 
+a value with format "\d+".  There's a new feature "/any/system/get.param?key=..." 
+that allows to see the values of the previous parameters on the console.  Both 
+previous features can only be invoked from localhost. Tags "acme:button", 
+"acme:submit", and "acme:link" no longer support the "test" attribute; use a 
+standard "jstl:if" tag to control whether the previous tags must be shown or not. 
+The CSV reader now ignores empty lines, which, in addition to #-comments, helps 
+make such files more readable. The logger now reports on every change to the system 
+clock or the seed to the random number generator. The random number generator is 
+now completely deterministic in all platforms, but the production platform. BOM 
+marks are now safely ignored in population files, which facilitates manipulating 
+them using tools like MS Excel.
+
+- 25.3.0 There was a bug in "@ValidEmail" that prevented optional email attributes.
+Peppered minor fixes.
+
+- 25.4.0 There was a bug in tag "acme:input-integer", which would output some junk 
+to the screen (something like "/>").  A bug in "acme:list" prevented showing the 
+details of a row when the screen was too narrow.  Listing responsiveness has been
+improved a lot, chiefly in the case of columns that display long pieces of text.
+Some validation messages were not properly i18d, e.g., "acme.validation.length", 
+"acme.validation.range", or "acme.validation.digits". Annotation "@ValidUrl" now 
+has a "remote" Booolean attribute that allows to control whether it must accept 
+remote HTTP links only or any link. The error messages output by "@ValidMoment" 
+have been fixed when the "past" attribute is activated. Navigation is a bit more 
+robust when the browser's built-in navigation capabilities are used. The unbinding 
+process was improved; now, attributes that couln't be properly bound and unbound 
+using the exact value entered by the user instead of the default value produced 
+by the failed binding process. All data entered in input boxes is trimmed before 
+they are submitted to your application.  Minor bug regarding the "DatatableInput" 
+model in REST services. Some useless internal helpers have been removed.
+
+- 25.5.0 Acme apps are a bit more resilient when the user uses a browser's built-in 
+navigation capabilities. (Recall that there's no appropriate solution as long as 
+the W3C "Navigation" API does not become a de facto standard.)  Minor corrections 
+to the UI: right menus are now properly aligned now; some hues were corrected; 
+forms are slightly more vertically-compact. The new URL validator has been debugged 
+and improved; it now rejects opaque URLs and URLs with user info when the "remote" 
+attribute is activated.  The "Sample-Data" helper was corrected to account for 
+the changes to valid/invalid URLs. The test replayer is up to 40% faster since it 
+clears the database schema whenever that's possible. Minor improvements to the 
+companion scripts. Fixed minor peppered bugs.
+
+- 25.6.0 The Framework's version number was hardcoded into the "acme.properties" 
+file; it's now read from the pom file. The default "error.jsp" page didn't set the 
+encoding properly. Minor adjustments to the table renderer used by the tester 
+analyser, which facilitates visualisation of long pieces of data and JSon data; 
+fixed some bugs regarding search boxes. There was an erratum in the error message 
+associated with "@ValidScore".  There was bug regarding computing the actual 
+current upper limit of an "@ValidMoment(past=true)"; it was mistakenly set to the 
+application initialisation moment.  Peppered minor bug fixes.
+
+** Year 2024 ******************************************************************
+
+- 24.1.0 The Spring framework was upgraded to quite a recent version.  Java 20 is 
+now fully supported.  There's a root POM file from which the other projects 
+inherit.  The testing system has been greatly improved.  The GUI of the inquirer
+has been greatly improved.  The logging system has been improved.  The 
+configuration system has been improved.  There's now a simple mechanism to endow
+views with titles.  The i18n resources are only cached for a every few seconds, 
+which simplifies hot changes.  Views are now transformed into HTML files that are 
+quite well formatted.  The features that are served by the framework now have 
+regular endpoints of the form "role/object/command".  Better support for 
+testing through helpers MomentHelper and RandomHelper.  Application E2E testing 
+is far more resilient against test cases that fail inside a test class with several 
+test cases.  Heavy refactoring was performed on class-member visibility, utility 
+methods, and other code-quality and code-maintenance improvements.  Acme's own 
+features can now be overloaded with new commands. Database annotations like @Table 
+or @Index now support using attribute names instead of column names (excepting 
+navigation attributes, which still require the "_id" suffix :/.  The work-area 
+data model has undergone a heavy refactoring that makes it far more efficient and 
+simpler to understand.  There's a new companion script called "create-launchers" 
+that simplifies creating launchers for all of your depots, projects, and starters.  
+The "clean-workspace" companion script now cleans your Eclipse installation, as well.
+
+- 24.2.0 Minor fixes.  Not distributed to the students.
+
+- 24.3.0 Minor fixes.  Not distributed to the students.
+
+- 24.4.0 The testing system was greatly improved and simplified.  There's a 
+template Excel file in "scrapbook" folder that may be very useful to generate 
+both sample and testing data.  The population files now support "#" comments that
+help section them.  The launchers were reorganised, and there are new ones to 
+run the new tester replayer and the tester analyser.   Additional support to add
+payloads to listings was provided.  Panics show more information on the 
+exceptions that caused them.  Peppered minor bug fixes were performed.  
+
+- 24.5.0 The "return" button in your views now skips over failed POST requests, 
+which typically helps navigate more smoothly and avoids some infamous Internal 
+Server Errors.  Improved visual support to find buttons/submits with the current
+focus, which facilitates moving around with your tab key.  Improvements to the 
+panic views, which may help find your bugs; it also has a handy return button.  
+The replayer now requests the user to hit ENTER before it goes ahead, which is 
+useful to have enough time to launch your profiler.  The replayer was refactored
+to prevent a bug with phantom requests that originate from HTTP 404 errors due 
+to an unfortunate behaviour of Spring custom error handlers.  The refactoring 
+resulted in some performance improvements; in the context of Acme Jobs, the 
+replayer saves about 10 seconds every 1000 replayed requests.  Test cases that 
+are encoded as .safe and .hack files are now inter-operable amongst Windows- and
+UNIX-based development environments; this facilitates recording tests in a Linux
+or MacOS platform and running them on a Windows platform or vice versa; this 
+problem is due to an incompatibility of the listing method provided by file 
+systems in Windows- and UNIX-based operating systems.  The replayer now reports 
+some exceptions that were silenced in earlier versions, which may help diagnose 
+some bugs.  The replayer now prevents resource leakage more aggressively in 
+order to allow for larger traces as smoothly as possible.  There was a subtle 
+inconsistency about the pattern used in the "Money" datatype and its corresponding 
+formatter.  Scripts "clean-workspace.cmd" and "create-launchers.cmd" have been 
+enhanced a bit.  Log files were rolled out with extension ".csv", instead of 
+extension ".log".  A bug in the external component that displays ASCII tables in 
+the tester analyser was patched to prevent some hangs.  Peppered minor bugs 
+were fixed.  
+
+** Year 2023 ******************************************************************
+
+- 23.1.0 The versioning scheme is now homogeneous: "year.deliverable.serial".
+The framework has undergone a heavy refactoring and has got many improvements.  
+The Abstract base classes have been re-worked from top to toe to ease dealing 
+with most common situations in simpler ways.  There's a brand-new data model 
+available that builds on work areas that are composed of datasets. The database 
+populator was re-worked from top to toe.  The database inquirer has got minor 
+improvements to facilitate reading the JPQL results.  The testing framework was 
+re-worked so that it can deal with time-aware and some hacking tests more easily.  
+The JSP tags have been improved and some redundant ones have been removed.  
+Minor fixes to many components.  JSP views can finally be changed and reloaded 
+at runtime, which eases debugging a lot.  Unicode is now fully supported when 
+dealing with text data.  
+
+- 23.2.0 Minor fixes.  Not distributed to the students.
+
+- 23.3.0 The references to the Acme Tag Library's been re-worked in an attempt to 
+work some infamous errors and warnings around when loading the projects that use
+the Acme Framework.  The debug panel shows some additional data that may be 
+useful for debugging.  During development and testing, the servicing time takes 
+exactly the number of seconds specified in "profile.properties".  Minor fixes 
+regarding the JSON-like parser used to de/serialise datatype instances from/in 
+population files.  
+
+- 23.3.1 Minor fixes to help testing time-aware features more easily.  It's 
+strongly encouraged that you should change the value of property 
+"acme.runtime.servicing-time" in file "profile.properties" to zero; that will 
+facilitate testing time-aware features.  Fixed serious bug that caused JPA flush
+dirty objects at unexpected moments, which resulted in unexpected exceptions 
+when trying to update objects with errors.  Fixed minor problem when requesting 
+a feature with a trailing slash.
+
+- 23.4.0 Fixed a few Unicode issues.  Improved implementation of "redirect" views.
+
+- 23.4.1 There was a problem to test listings with more that 35 items, which has 
+been fixed.  
+
+- 23.5.0 Fixes regarding using multiple input selects in the same form.  Fixes 
+regarding getting data from the request data work area.  
+
+- 23.5.1 A bug that prevents dealing with foreign null keys was fixed.  There's a 
+handy script called "create-launchers" that creates a launcher for every depot, 
+project, and starter in your workspace.  This version was distributed to some 
+beta-testing students only.
+
+** Year 2022 ******************************************************************
+
+- 22.0 The framework is finally a standalone component.  The populator has been 
+greatly enhanced.  The logging system has been greatly enhanced.  Many UI 
+usability improvements.  Support for cloud deployment was removed due to the 
+many inconvenients induced by a few students.  
+
+- 22.1 Trivial bug fixes.  The structure of the starters that accompany the 
+framework has been homogenised.  
+
+- 22.2 Minor corrections regarding printing the results of the inquirer.  Minor 
+corrections to the testing framework to prevent the infamous "Element did not 
+stale" exception and to facilitate loading performance logs into Excel.  Minor 
+changes to adapt the starters to the new version of the framework.  Minor 
+corrections to support VisualVM instrumentation for profiling purposes.  
+
+- 22.3 Minor bug fixes and improvements.  The framework provides a new role called
+"Any", which simplifies writing features that involve all of the principals.  
+
+- 22.4 Minor bug fixes and improvements.  The efficiency of the populator was 
+improved.  The efficiency of some methods in class "AbstractTest" has been 
+greatly improved.  (This was a short-lived version.) 
+
+- 22.5 Minor bug regarding UTC time was fixed.  Improved support to test temporal 
+constraints.
+
+- 22.5.1 This version was released through the forum as a quick fix for students 
+who had trouble with attributes whose names have forbidden prefixes ("set", 
+"get", and "is").  The fix will be included in the following major release.  
+Thus, students who do not have any attributes with forbidden prefixes should 
+wait for the next major update.  
+
+- 22.5.2 This version was released through the forum as a quick fix for students 
+who had trouble when they attempted to unbind an attribute called "item" and 
+there was a validation or a binding error.  The fix will be included in the 
+following major release.  Thus, students who do not unbind any attribute called 
+"item" should wait for the next major update.
+
+- 22.6 Minor changes to enhance the logs.  Minor changes to enhance Java vs.  
+Kebab name conventions.  The database populator is much faster when testing 
+since it now just cleans the schema (i.e., no schema rebuilt is required).  The 
+code was cleaned up to remove many useless annotations.  A bug with some missing 
+thread-local variables was fixed in controllers.  Default validation messages 
+can now be re-defined.  Fixed bug regarding making some input boxes read-only.
+
+- 22.7 Minor changes to the populator that reduce the time required to report 
+errors in the population files.  Fixed error with optional relations.  
+
+- 22.8 Minor improvements to the populator to detect more errors in sample data.  
+Corrected minor bug when displaying errors regarding repetitive patterns.  
+Misconfigurations in Firefox or Geckodriver are now properly reported.  Fixed 
+bug when checking that global errors exists in a form during testing.  Minor 
+improvements to input checkboxes.  
+
+** Year 2021 ******************************************************************
+
+- 21.0 The versioning scheme was changed from "semester.year.serial" to 
+"year.deliverable" to improve traceability. 
+
+- 21.1 Many improvements to profiles, population, launcher, error handling, and 
+testing support.
+
+- 21.2 Fixed minor bugs with tags "acme:form-select" and "acme:form-checkbox".
+
+- 21.3 Fixed some bugs that prevented the populator from working well when 
+deployed to Clever Cloud.
+
+- 21.4 The testing framework has been greatly simplified and enhanced.
+
+- 21.5 Minor corrections and improvements to the testing framework, which now 
+supports performance testing.
+
+- 21.6 Minor corrections to the performance testing framework.
+
+- 21.7 Minor corrections that were not released to the public.
+
+** Year 2020 ******************************************************************
+
+- 2.19.0 A brand-new framework is available!  Previous versions are now abandoned.
+
+- 2.19.1 Fixed minor problems with Clever-Cloud deployment.
+
+- 2.19.2 Fixed problem when signing out in a Clever-Cloud deployment.
+
+- 2.19.3 Fixed bug: the delete workflow did not invoke the validate method.
+
+- 2.19.4 Fixed small bugs in custom tags.
+
+- 2.19.5 Added support for datatypes in the user space and PERFORM workflows.  
+
+- 2.19.6 Added basic support for JUnit testing.
+
+- 2.19.7 Added support for HTTPS when deploying to Clever Cloud.
+
+- 2.19.8 Fixed minor problems with LocalisedDoubleFormatter, 
+ConversionConfiguration, and acme:message.
+
+- 2.19.9 Fixed some problems with conversion service to prevent default 
+non-localised converters and minor index reporting problem with database 
+populator.  
+
+- 2.19.a Fixed minor problem to allow for testing via JUnit.
+
+- 2.19.b Improved database connection strings.  Apps now accept a "debug" param to
+show debugging info even if the request did not originate from localhost.
+
+** Year 2019 ******************************************************************
+
+- 2.18.0 Many improvements to the populator to find the topological order to save 
+objects.
+
+- 2.18.1 Fixed minor bugs with the input tags.
+
+- 2.18.2 Internal version not distributed to the students.
+
+- 2.18.3 The framework includes some basic support for functional testing building
+on mocks.
+
+** Year 2018 ******************************************************************
+
+- 2.17.0 The versioning scheme was changed from the typical "major.minor" one to 
+"semester.year.serial". Many improvements to validation and error reporting 
+during validation.
+
+- 2.17.1 Fixed some bugs regarding functional testing.
+
+** Year 2017 ******************************************************************
+
+- 5.0 Most configuration files are generated automatically now.
+
+- 5.1 First attempt to create a full testing framework.
+
+** Year 2016 ******************************************************************
+
+- 4.0 The populator's been enhanced.  Added support to deploy to Clever Cloud.  
+
+- 4.1 Fixed minor bugs.
+
+** Year 2015 ******************************************************************
+
+- 3.0 Fixed many bugs.
+
+- 3.1 Added support for custom tags.  
+
+** Year 2014 ******************************************************************
+
+- 2.0 Added an automatic populator.
+
+- 2.1 The populator now validates the entities automatically.
+
+** Year 2013 ******************************************************************
+
+- 1.0 Added support for explicit transaction management.
+
+- 1.1 Apache Tiles was integrated into the framework.  
+
+** Year 2012 ******************************************************************
+
+- 0.0 A new WIS development framework is out!

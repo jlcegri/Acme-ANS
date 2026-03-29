@@ -1,0 +1,89 @@
+#validation-es.i18n
+
+
+
+acme.validation.airline.duplicated-code.message = Código IATA incorrecto, ya está en uso
+acme.validation.leg.duplicated-code.message = Número de vuelo incorrecto, ya está en uso
+acme.validation.leg.same-airports.message = Los aeropuertos de salida y llegada no pueden ser los mismos
+
+acme.validation.phoneNumber.message = Número de teléfono incorrecto. Debe tener un "+" opcional seguido de entre 6 y 15 dígitos.
+acme.validation.shortText.message = Debe contener entre 1 y 50 caracteres
+acme.validation.identifier.message = Identificador incorrecto. Debe comenzar con entre 2 y 3 letras seguido de 6 dígitos.
+
+acme.validation.leg.wrong-scheduled-arrival.message = La hora de llegada es anterior a la hora de salida
+acme.validation.leg.NotNull.message = El tramo o la aerolinea no pueden ser nulos
+acme.validation.leg.wrong-flight-number.message = El número de vuelo debe comenzar con el código IATA de la aerolinea
+acme.validation.leg.draftMode.updated.message = Este tramo ya ha sido publicado y no se puede actualizar
+acme.validation.leg.draftMode.deleted.message = Este tramo ya ha sido publicado y no se puede borrar
+acme.validation.leg.draftMode.published.message = Este tramo ya ha sido publicado
+acme.validation.leg.departure-airport-not-null.message = No puede ser nulo
+acme.validation.leg.arrival-airport-not-null.message = No puede ser nulo
+acme.validation.leg.aircraft-not-active.message = Esta aeronave está en mantenimiento
+acme.validation.leg.scheduled-departure-not-future.message = La salida estimada debe ser en el futuro
+acme.validation.leg.scheduled-arrival-not-future.message = La llegada estimada debe ser en el futuro
+acme.validation.flight.legs.negative-layovers = El vuelo debe contener al menos un tramo
+acme.validation.flight.draftMode.updated.message = Este vuelo ha sido publicado y no se puede actualizar
+acme.validation.flight.draftMode.deleted.message = Este vuelo ha sido publicado y no se puede borrar
+acme.validation.flight.draftMode.published.message = Este vuelo ya ha sido publicado
+acme.validation.flight.no-legs.message = Para que un vuelo sea publicado, debe tener al menos un tramo
+acme.validation.flight.legs-not-published.message = Todos los tramos del vuelo deben estar publicados
+acme.validation.flight.legs-overlap.message = Para que un tramo sea publicado, no puede solaparse con los tramos ya publicados
+acme.validation.flight.legs-not-consecutive.message = Cuando un vuelo no requiere trasbordo, los aeropuertos de llegada y salida de los tramos deben ser consecutivos
+acme.validation.flight.selfTransfer-legs-not-consecutive.message = Para cambiar que un vuelo no requiere trasbordo, los aeropuertos de llegada y salida deben ser consecutivos en los vuelos publicados
+
+acme.validation.flightcrewmember.identifier.message = Identificador incorrecto
+
+acme.validation.activitylog.message = Registro de actividades inválido
+acme.validation.activitylog.registrationmoment.message = Momento de registro inválido
+acme.validation.activitylog.flightassignment.publish.message = La asignación del vuelo debe estar publicada
+
+acme.validation.customer.identifier.message = Identificador incorrecto
+acme.validation.customer.duplicated-identifier.message = Identificador incorrecto, ya está en uso
+
+acme.validation.assistanceAgent.identifier.message = Identificador incorrecto
+acme.validation.assistanceAgent.duplicated-employeeCode.message = Codigo de empleado incorrecto, ya esta en uso.
+
+acme.validation.service.promotioncode.year.message = Año del código promocional incorrecto.
+acme.validation.service.duplicated-promotionCode.message = Código promocional incorrecto, ya esta en uso.
+
+acme.validation.technician.licenseNumber.message = Número de licencia inválido. Debe comenzar con 2 o 3 letras mayúsculas seguidas de 6 dígitos.
+acme.validation.technician.duplicated-licenseNumber.message = Número de licencia inválido, ya está en uso.
+
+acme.validation.booking.duplicated-locatorCode.message = Codigo de localización incorrecto, ya esta en uso
+
+acme.validation.flightcrewmember.duplicated-employeeCode.message = Codigo de empleado incorrecto, ya esta en uso
+
+acme.validation.claim.resolutionPercentage.message = Porcentaje de resolución incorrecto. El porcentaje de resolución debe ser mayor o igual que el anterior.
+
+acme.validation.trackinglog.incorrect-lastUpdateMoment.message = Última actualización incorrecta. La última actualización no puede ser anterior al momento de registro.
+acme.validation.trackinglog.incorrect-status-pending.message = Estado incorrecto. Si el porcentaje de resolución es 100, el estado debe ser 'ACCEPTED' o 'REJECTED'.
+acme.validation.trackinglog.incorrect-status.message = Estado incorrecto. Si el estado es 'ACCEPTED' o 'REJECTED', el porcentaje de resolución debe ser 100.
+
+acme.validation.airport.duplicated-iataCode.message = Código IATA incorrecto, ya está en uso por otro aeropuerto.
+
+acme.validation.iataCode.message = Código IATA incorrecto, debe estar compuesto por 3 letras mayúsculas.
+
+acme.validation.maintenanceRecord.incorrect-dates.message = Error en las fechas. La fecha de la próxima inspección debe ser posterior a la fecha del mantenimiento actual
+acme.validation.maintenanceRecord.incorrect-maintenanceTasks.message = Error. Para poder publicar el registro de mantenimiento, debe incluir al menos una tarea publicada y no debe contener tareas sin publicar
+acme.validation.maintenanceRecord.next-inspection-null.message = Error. La fecha de la próxima inspección no puede ser nula
+acme.validation.maintenanceRecord.draftMode.message = Los registros publicados no pueden eliminarse ni modificarse.
+acme.validation.maintenanceRecord.not-completed.message = El registro debe ser completado antes de publicarlo
+
+acme.validation.maintenanceTask.duplicated-combination.message= Este registro ya está relacionado con la tarea seleccionada.
+acme.validation.maintenanceTask.task-in-draft-in-published-record.message = No puedes añadir una tarea en modo borrador a un registro público.
+acme.validation.maintenanceTask.different-technicians.message = La tarea y el registro no pertenecen al mismo técnico ni están públicas.
+acme.validation.maintenanceTask.null-maintenanceRecord.message = El registro no puede ser nulo
+acme.validation.maintenanceTask.null-task.message = La tarea no puede ser nula
+
+acme.validation.validCurrency.message = Error. Tienes que usar una divisa válida (EUR, GBP, USD)
+
+acme.validation.task.alreadyPublished.message = Esta tarea ya ha sido publicada.
+
+acme.validation.flightassignment.flightcrewmember.available.message = Solo se pueden asignar miembros disponibles
+acme.validation.flightassignment.leg.completed.message = No puedes asignar la tarea a un tramo completado
+acme.validation.flightassignment.leg.overlap.message = Los tramos no se pueden solapar
+acme.validation.flightassignment.duty.pilot.message = Cada tramo solo puede tener un piloto
+acme.validation.flightassignment.duty.copilot.message = Cada tramo solo puede tener un copiloto
+
+acme.validation.locatorCodePattern.message = Codigo de localizacion incorrecto. Debe tener una longitud entre 6 y 8 caracteres, y cada carácter debe ser una letra mayúscula de la A a la Z o un dígito del 0 al 9 (AAA999)
+acme.validation.passportNumberPattern.message = Numero de pasaporte incorrecto. Debe tener una longitud entre 6 y 9 caracteres, y cada carácter debe ser una letra mayúscula de la A a la Z o un dígito del 0 al 9 (AAA9999)

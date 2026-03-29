@@ -1,0 +1,5 @@
+key,key:userAccount,employeeCode,spokenLanguages,moment,briefBio,salary,picture,key:airline
+#base-entity,,,,,,,,
+assistanceAgent-01,user-account-assistanceAgent-01,JL000000,Lorem ipsum dolor sit ame,2012/07/02 0:00,Lorem ipsum dolor sit amet. consectetur adipiscing elit. Sed do: eiusmod tempor incididunt ut labore et dolore magna aliqua! Ut*,500000.00 EUR,http://lorem.com/ipsum,airline-01
+assistanceAgent-02,user-account-assistanceAgent-02,KL000027,Lorem ipsum dolor sit ame,2012/07/02 0:00,Lorem ipsum dolor sit amet. consectetur adipiscing elit. Sed do: eiusmod tempor incididunt ut labore et dolore magna aliqua! Ut*,500000.00 EUR,http://lorem.com/ipsum,airline-01
+assistanceAgent-03,user-account-assistanceAgent-03,OL000127,Lorem ipsum dolor sit ame,2012/07/02 0:00,Lorem ipsum dolor sit amet. consectetur adipiscing elit. Sed do: eiusmod tempor incididunt ut labore et dolore magna aliqua! Ut*,500000.00 EUR,http://lorem.com/ipsum,airline-01
