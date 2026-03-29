@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src='src/main/resources/META-INF/resources/images/logo.png'>
+
 # Acme AirNav Solutions (Acme-ANS)
 
 **A web information system for managing charter-flight airport operations**
